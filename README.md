@@ -1,121 +1,147 @@
-<div align="center">
+ <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:123B80,100:06B6D4&height=200&section=header&text=ARNOB%20CHANDRA%20DAS%20HIMU&fontSize=30&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20CSE%20STUDENT&descAlignY=60&descSize=14" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,40:0F3B82,100:06B6D4&height=240&section=header&text=ARNOB%20CHANDRA%20DAS%20HIMU&fontSize=31&fontColor=E0F2FE&fontAlignY=43&desc=SOFTWARE%20ENGINEER%20%7C%20DEVELOPER%20%7C%20TECH%20ENTHUSIAST&descSize=12&descAlignY=62&animation=fadeIn" width="100%"/>
 
 <br/>
 
-<img src="https://github.com/ARNOB334.png" width="140" alt="Arnob Profile"/>
+<img src="https://github.com/ARNOB334.png" width="125" alt="Arnob"/>
 
-# Hey, I'm Arnob Chandra Das Himu 👋
+# ARNOB CHANDRA DAS HIMU
 
-### 🚀 Aspiring Software Engineer | Flutter Developer | AI/ML Enthusiast
+### `Software Engineer in Progress`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+Ideas+Into+Software;Flutter+%26+Dart+Developer;Exploring+Python+%26+AI%2FML;Code.+Learn.+Build.+Repeat." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I'm+Arnob.;I+turn+ideas+into+software.;Flutter+%7C+Dart+%7C+Python;Exploring+AI+%26+Machine+Learning.;Always+Building.+Always+Learning." />
 
 <br/>
 
 <a href="https://github.com/ARNOB334">
-<img src="https://komarev.com/ghpvc/?username=ARNOB334&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=ARNOB334&style=for-the-badge&color=0EA5E9&label=VISITORS"/>
 </a>
-
 <a href="https://github.com/ARNOB334?tab=followers">
-<img src="https://img.shields.io/github/followers/ARNOB334?style=for-the-badge&color=0891B2&label=FOLLOWERS"/>
+<img src="https://img.shields.io/github/followers/ARNOB334?style=for-the-badge&logo=github&color=2563EB&label=FOLLOWERS"/>
 </a>
 
-<br/>
+<br/><br/>
 
-*Turning curiosity into code and ideas into reality.*
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a Computer Science and Engineering student passionate about software development, problem-solving and emerging technologies.
-
-- 🎓 Computer Science and Engineering Student.
-- 💻 Passionate about Software Engineering.
-- 📱 Developing applications using Flutter and Dart.
-- 🐍 Exploring Python programming.
-- 🤖 Learning Artificial Intelligence and Machine Learning.
-- 🧠 Improving Data Structures and Algorithms skills.
-- 🤝 Interested in open-source projects and collaboration.
-- 🎯 Working towards becoming a professional Software Engineer.
-
----
-
-## ⚡ Current Focus
-
-<div align="center">
-
-| 💻 Software Engineering | 📱 Mobile Development |
-|:---:|:---:|
-| Clean Code & Architecture | Flutter & Dart |
-| 🐍 Python & Programming | Supabase & Database |
-| 🤖 AI & Machine Learning | 🚀 Application Development |
+`SOFTWARE DEVELOPMENT` &nbsp; `MOBILE APPS` &nbsp; `AI / ML`
 
 </div>
 
 ---
 
-## 🛠️ Technologies & Tools
+## `01` — Developer Profile
+
+```yaml
+name: Arnob Chandra Das Himu
+role: Aspiring Software Engineer
+education: Computer Science & Engineering
+
+specialization:
+  - Software Development
+  - Mobile Application Development
+  - Artificial Intelligence
+
+currently_working_with:
+  - Flutter
+  - Dart
+  - Supabase
+  - Python
+
+currently_exploring:
+  - Machine Learning
+  - Data Structures & Algorithms
+  - Software Architecture
+
+mission: >
+  Building meaningful software
+  and solving real-world problems.
+```
+
+## `02` — Developer Terminal
 
 <div align="center">
 
-### Programming Languages
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&pause=1800&color=38BDF8&center=true&vCenter=true&width=600&lines=%24+whoami;Arnob+Chandra+Das+Himu;%24+echo+%22Building+the+future%22;Building+one+project+at+a+time.;%24+git+status;Learning+%7C+Developing+%7C+Improving;%24+exit+0" />
+
+</div>
+
+## `03` — Engineering Stack
+
+<div align="center">
+
+**PROGRAMMING LANGUAGES**
 
 <img src="https://skillicons.dev/icons?i=c,cpp,java,python,dart,js&theme=dark"/>
 
-### Frameworks & Development
+<br/><br/>
+
+**FRAMEWORKS & DEVELOPMENT**
 
 <img src="https://skillicons.dev/icons?i=flutter,html,css,react,nodejs&theme=dark"/>
 
-### Database & Developer Tools
+<br/><br/>
+
+**DATABASE & DEV TOOLS**
 
 <img src="https://skillicons.dev/icons?i=supabase,firebase,mysql,git,github,vscode,figma,linux&theme=dark"/>
 
 </div>
 
----
-
-## 📊 GitHub Analytics
+## `04` — GitHub Intelligence
 
 <div align="center">
 
-<img height="180" width="49%" src="https://github-readme-stats.vercel.app/api?username=ARNOB334&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ARNOB334&show_icons=true&hide_border=true&bg_color=0B1220&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&include_all_commits=true"/>
 
-<img height="180" width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARNOB334&layout=compact&langs_count=8&theme=transparent&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARNOB334&layout=compact&hide_border=true&bg_color=0B1220&title_color=38BDF8&text_color=C9D1D9&langs_count=8"/>
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=ARNOB334&theme=transparent&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=ARNOB334&theme=transparent&hide_border=true&background=0B1220&ring=38BDF8&fire=06B6D4&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E"/>
 
 </div>
 
----
-
-## 🌆 3D Contribution Skyline
+## `05` — Contribution Architecture
 
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D Contribution Graph"/>
+<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contribution"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ARNOB334&bg_color=0B1220&color=38BDF8&line=2563EB&point=FFFFFF&area=true&hide_border=true&custom_title=DEVELOPMENT%20ACTIVITY" width="100%" alt="Development activity"/>
 
 </div>
 
----
-
-## 📈 Contribution Activity
+## `06` — Selected Projects
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ARNOB334&bg_color=0D1117&color=38BDF8&line=2563EB&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Coding%20Journey" width="100%"/>
+<a href="https://github.com/ARNOB334/Nursing-Management-System">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ARNOB334&repo=Nursing-Management-System&theme=transparent&bg_color=0B1220&title_color=38BDF8&text_color=C9D1D9&hide_border=true"/>
+</a>
+<a href="https://github.com/ARNOB334/Road-Management-System">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ARNOB334&repo=Road-Management-System&theme=transparent&bg_color=0B1220&title_color=38BDF8&text_color=C9D1D9&hide_border=true"/>
+</a>
 
 </div>
 
----
+### 🩸 BloodLink
 
-## 🏆 GitHub Achievements
+**Blood Donation & Donor Management Application**
+
+A Flutter application concept focused on connecting blood donors with people who need blood.
+
+| Feature | Description |
+|---|---|
+| Authentication | Donor registration and login |
+| Donor Matching | Blood group-based matching |
+| Blood Requests | Receiver request management |
+| Donation History | Track previous donations |
+
+`Flutter` `Dart` `Supabase`
+
+## `07` — GitHub Achievements
 
 <div align="center">
 
@@ -123,68 +149,32 @@ I'm a Computer Science and Engineering student passionate about software develop
 
 </div>
 
----
-
-## 🚀 Featured Projects
+## `08` — Contribution Snake
 
 <div align="center">
 
-<a href="https://github.com/ARNOB334/Nursing-Management-System">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ARNOB334&repo=Nursing-Management-System&theme=transparent&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9"/>
-</a>
-
-<a href="https://github.com/ARNOB334/Road-Management-System">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=ARNOB334&repo=Road-Management-System&theme=transparent&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9"/>
-</a>
+<img src="https://raw.githubusercontent.com/ARNOB334/ARNOB334/output/github-snake-dark.svg" width="100%" alt="Animated Contribution Snake"/>
 
 </div>
 
-### 🩸 BloodLink — Blood Donation Management
-
-A Flutter-based application concept designed to connect blood donors with people who need blood.
-
-**Tech Stack:** Flutter · Dart · Supabase
-
-- Donor registration and authentication.
-- Blood group-based donor matching.
-- Blood request management.
-- Donation history tracking.
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/ARNOB334/ARNOB334/output/github-snake-dark.svg" width="100%" alt="Animated GitHub Contribution Snake"/>
-
-</div>
-
----
-
-## 🤝 Connect With Me
+## `09` — Let's Connect
 
 <div align="center">
 
 <a href="https://github.com/ARNOB334">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=38BDF8"/>
 </a>
 
 <a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
 </a>
 
-</div>
+<br/><br/>
 
-<br/>
+### `BUILD. BREAK. DEBUG. REPEAT.`
 
-<div align="center">
+*Thanks for exploring my digital workspace.*
 
-### 💙 Thanks for visiting my profile!
-
-**Code. Learn. Build. Repeat.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:123B80,100:06B6D4&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F3B82,100:06B6D4&height=130&section=footer" width="100%"/>
 
 </div>
-
