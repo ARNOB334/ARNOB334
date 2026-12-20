@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:123B80,100:06B6D4&height=200&section=header&text=ARNOB%20CHANDRA%20DAS%20HIMU&fontSize=30&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20CSE%20STUDENT&descAlignY=60&descSize=14" width="100%"/>
@@ -188,4 +187,4 @@ A Flutter-based application concept designed to connect blood donors with people
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,50:123B80,100:06B6D4&height=120&section=footer" width="100%"/>
 
 </div>
-```
+
