@@ -1,3 +1,16 @@
+
+---
+
+## 🐍 My Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ARNOB334/ARNOB334/output/github-snake-dark.svg" width="100%" alt="Animated GitHub Contribution Snake"/>
+</p>
+
+---
+
+
+
 ## 🌆 My 3D Contribution Skyline
 
 ![3D Contribution](./profile-3d-contrib/profile-night-view.svg)
